@@ -4,9 +4,9 @@
 python generate.py \
   --title "Course details" \
   --dst ../details \
-  --source "/Users/peter/Nextcloud/onderwijs/Machine Learning/Lectures/01 Course details/CourseDetails.generic.key" \
+  --source "'/Users/peter/Nextcloud/onderwijs/Deep Learning/Lecture 0/lecture00.course-details.key'" \
   --base-url "https://dlvu.github.io/details" \
-  --pdf-link "https://dlvu.github.io/lectures/Course_details.2024.pdf"
+  --pdf-link "https://dlvu.github.io/pdfs/course-details.annotated.pdf"
 
 #python generate.py \
 #    --title "Convolutions" \
